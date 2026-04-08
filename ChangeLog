@@ -1,0 +1,303 @@
+2016-07-21  Mike Kupfer  <mike.kupfer@xemacs.org>
+
+	* README.xemacs-packaging: New.
+	* Makefile (MAINTAINER): Change to xemacs-beta.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.35 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.34 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+	* mh-e.texi: Restore CVS keyword expansions.  Update for texinfo 5.x.
+
+2011-03-18  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.33 released.
+
+2011-03-17  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* mh-mime.el (mh-mhn-directive-present-p):
+	Use unquoted symbols for `block', `return-from', as always
+	document but only recently enforced in XEmacs 21.5.
+
+2009-08-18  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.32 released.
+
+2009-08-13  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* mh-e.el:
+	* mh-index.el:
+	* mh-seq.el:
+	If #'values is an alias for #'list, force the compiler to use
+	#'list.  This way, code compiled with 21.4  will also work on
+	XEmacs binaries with real support for multiple values.
+
+2007-10-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.31 released.
+
+2007-10-14  Mike Kupfer  <mike.kupfer@xemacs.org>
+
+	* Makefile (MAINTAINER): change from XEmacs Beta to me.
+
+2007-10-13  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.30 released.
+
+2007-10-13  Aidan Kehoe  <kehoea@parhasard.net>
+
+	* mh-utils.el (mh-funcall-if-exists):
+	If a function is bound at compile time, that has a limited amount
+	to do with whether it's bound at runtime. Don't trust the check at
+	compile time, use the runtime check instead. 
+	* mh-xemacs-icons.el (require):
+	#'require of toolbar is superflous, since we may well be compiled
+	by a build without toolbar support but run on one with toolbar
+	support, and the previous change to mh-utils.el makes the
+	compile-time state irrelevant.
+
+2005-03-14  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.29 released.
+
+2003-07-16  Stephen J. Turnbull  <stephen@xemacs.org>
+
+	* mh-xemacs-icons.el: Fix toolbar initialization.
+
+2004-09-29  Steve Youngs  <steve@youngs.au.com>
+
+	* Makefile (REQUIRES): Add ecrypto.
+
+2003-11-18  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.28 released.
+
+2003-11-17  Steve Youngs  <sryoungs@bigpond.net.au>
+
+	* Makefile (MAINTAINER): Change to XEmacs Beta, I don't have time
+	for it anymore.
+
+	* package-info.in (description): Update.
+
+2003-10-31  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.27 released.
+
+2003-10-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.26 released.
+
+2003-09-16  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.25 released.
+
+2003-09-16  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (LISPFILES): List the source files in an explicit order
+	to fix building on XEmacs 21.1.
+	(EXTRA_SOURCES): Add a couple of missing files.
+
+2003-09-03  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.24 released.
+
+2003-09-03  Steve Youngs  <youngs@xemacs.org>
+
+	* Sync to upstream version 7.4.2.
+	See 'ChangeLog.upstream' for details.
+
+	* mh-gnus.el: New file.
+
+	* package-info.in (provides): Add missing provides.
+
+	* Makefile (AUTHOR_VERSION): Bump.
+
+2003-05-19  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.23 released.
+
+2003-05-19  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (REQUIRES): Add eterm, os-utils.
+
+2003-05-14  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.22 released.
+
+2003-05-14  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (REQUIRES): Add net-utils.
+
+2003-04-30  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.21 released.
+
+2003-04-30  Steve Youngs  <youngs@xemacs.org>
+
+	* mh-e.texi: Drop back to the latest released version of this
+	file. 
+
+2003-04-29  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.20 released.
+
+2003-04-29  Steve Youngs  <youngs@xemacs.org>
+
+	* Sync to upstream version 7.3
+
+	* Makefile (LISPFILES): New.  Uses wildcard so I don't have to
+	worry about new files.
+	(ELCS): Use it.
+	(AUTHOR_VERSION): Bump.
+	(REQUIRES): Add xemacs-devel for checkdoc dependency.
+
+	* package-info.in (provides): Add missing provides.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	Delete explicit compile:: and binkit: rules.
+	Don't add custom-load.elc to the list of generated elc's.
+	Use STANDARD_DOCS instead of explicitly giving the targets
+	and dependencies.
+
+2003-03-02  Norbert Koch  <nk@viteno.net>
+
+	* Makefile (VERSION): XEmacs package 1.19 released.
+
+	* Makefile (VERSION): XEmacs package 1.18 released.
+
+2003-02-10  Steve Youngs  <youngs@xemacs.org>
+
+	* Sync to upstream version 7.2.
+
+	* Makefile (AUTHOR_VERSION): Bump to version 7.2.
+
+	* package-info.in (provides): Add missing provides.
+
+2003-01-13  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.17 released.
+
+2003-01-08  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (AUTHOR_VERSION): Bump to version 7.1.
+	(ELCS): Add mh-alias.elc, mh-customize.elc, mh-identity.elc.
+	(EXTRA_SOURCES): Add mh-loaddefs.el
+	(REQUIRES): Add sh-script, fsf-compat.
+
+2003-01-03  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (REQUIRES): Add rmail tm apel.
+
+2002-12-31  Steve Youngs  <youngs@xemacs.org>
+
+	* Sync to upstream version 7.0
+
+	* README: New file.
+
+	* MH-E-NEWS: New file.
+
+	* ChangeLog.upstream: New file.
+
+	* COPYING: New file.
+
+	* mh-xemacs-compat.el: New file.
+
+	* mh-speed.el: New file.
+
+	* mh-index.el: New file.
+
+	* Makefile (AUTHOR_VERSION): Bump to 7.0.
+	(MAINTAINER): Change to mh-e devel ML.
+	(REQUIRES): Add gnus, speedbar.
+	(ELCS): Add mh-index.elc, mh-speed.elc, mh-xemacs-compat.elc.
+	(EXTRA_SOURCES): New.
+	(compile): Rearrange to build autoloads first.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+	* Makefile: Use `compile' instead of hard-coded `all'.
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-10-14  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (MANUAL): Removed (unused).
+
+2002-10-07  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.16 released.
+
+2002-09-30  Ville Skyttä  <scop@xemacs.org>
+
+	* mh-comp.el: Add autoloaded auto-mode-alist association.
+
+2002-08-05  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.15 released.
+
+2002-08-02  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (AUTHOR_VERSION): Set to 5.0.2.
+
+2002-07-16  Adrian Aichner  <adrian@xemacs.org>
+
+	* .cvsignore: Add generated .info* and .html files.
+
+2002-01-13  Steve Youngs  <youngs@xemacs.org>
+
+	* package-info.in (provides): Update to include all provides.
+
+2002-01-07  Adrian Aichner  <adrian@xemacs.org>
+
+	* Makefile (HTML_FILES): New.
+	* Makefile (HTML_DEP): New.
+
+2000-05-08  Andreas Jaeger  <aj@suse.de>
+
+	* mh-e.el (mh-regenerate-headers): Update mh-msg-count.
+
+	* mh-comp.el (mh-reply): Distinguish "cc" from "all" for
+	reply-to.
+	Patches by Mike Kupfer <kupfer@eng.sun.com>.
+
+1998-07-12  SL Baur  <steve@altair.xemacs.org>
+
+	* mh-utils.el (mh-handle-process-error): screen-width -> frame-width.
+	(mh-show-msg): screen-height -> frame-height.
+
+1998-01-24  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile (VERSION): Update to package standard 1.0.
+	* package-info.in: Ditto.
+
+1998-01-12  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile: Update to newer package interface.
+
+1997-12-10  Markus Linnala  <maage@cs.tut.fi>
+
+	* mh-e.el (mh-e-load-hook): New hook.
+
+	* mh-comp.el (mh-user-agent-compose) New function to act as
+	`mail-user-agent' entry point to mh-e.
+
+1997-01-05  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile: Update to newer package interface
+
+1997-12-21  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile: Created.

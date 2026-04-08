@@ -1,0 +1,30 @@
+-*- outline -*-
+
+This file contains notes on packaging new versions of MH-E.
+
+* Upstream Information
+
+The MH-E sources are split into two pieces.  One piece contains the
+bulk of the code; it is part of the GNU Emacs source tree at
+https://savannah.gnu.org/projects/emacs.  The other piece contains
+contrib code, the MH-E Developer Guide, test code and XEmacs-specific
+sources; it lives at https://sourceforge.net/projects/mh-e/ .  
+
+As of MH-E 8, the source tree was rearranged, with separate
+directories for the Lisp code, the User Guide, and images.
+
+Starting with GNU Emacs 25, upstream is no longer making an effort to
+support XEmacs (or older Emacs releases), though patches are probably
+welcome.
+
+* Known Issues
+
+MH-E provides a very limited public API.  Packages that use its
+internal API, like tm and apel, are pretty much guaranteed not to work
+with MH-E 8.  The good news is that MH-E 8 has decent MIME support,
+which makes tm obsolete.
+
+A previous maintainer tried to package MH-E 8.3 for XEmacs and gave up
+after running into compiler errors that he couldn't resolve.  See
+http://tracker.xemacs.org/XEmacs/its/issue298 .
+
